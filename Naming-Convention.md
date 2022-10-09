@@ -1,10 +1,10 @@
 The naming convention that this project uses for naming PCBs. Source code uses this naming convention when referring to a specific module or board.
 
-### Main PCB / Completed Device (2 digits)
+### Main PCB / Completed Device (2 digit)
    
 `SW<model_number><number_channels * 2>`
       
-### Modules / Panels (3 character)
+### Modules / Panels (3 digit)
    
 `SW<model_number><type><variant>`
 
