@@ -1,1 +1,1 @@
-Welcome to the SW32 wiki!
+Welcome to the SW22 wiki!
